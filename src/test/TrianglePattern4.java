@@ -14,7 +14,7 @@ public class TrianglePattern4 {
 			}
 			System.out.println("");
 		}
-
+		System.out.println("Triangle pattern 4 end");
 	}
 
 }
